@@ -269,7 +269,7 @@ The training datasets are **not** part of this repository and keep their own lic
 
 **Author · Scholar Profile:** [Rishabh Aryan](https://rishabh-bgp.github.io/scholar-profile/)
 
-**Er. Rishabh Aryan**, M.Tech student in Artificial Intelligence and Data Science, IIIT Bhagalpur.
+**Rishabh Aryan**, M.Tech student in Artificial Intelligence and Data Science, IIIT Bhagalpur.
 GitHub: [@Rishabh-bgp](https://github.com/Rishabh-bgp)
 
 ## Acknowledgements
